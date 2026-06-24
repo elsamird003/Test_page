@@ -1,0 +1,51 @@
+╔══════════════════════════════════════════════════════════════╗
+║           SHPE Test Page — First-Time Setup                  ║
+╚══════════════════════════════════════════════════════════════╝
+
+  After cloning the repo, open a terminal and run these
+  commands from the project root (the folder with manage.py).
+
+
+  ┌─ Step 1 ─ Enter the project directory ─────────────────────
+  │
+  │   cd path\to\Test_page
+  │
+  └────────────────────────────────────────────────────────────
+
+
+  ┌─ Step 2 ─ Create a virtual environment ────────────────────
+  │
+  │   python -m venv .venv
+  │
+  └────────────────────────────────────────────────────────────
+
+
+  ┌─ Step 3 ─ Activate the virtual environment ────────────────
+  │
+  │   .\.venv\Scripts\Activate.ps1
+  │
+  └────────────────────────────────────────────────────────────
+
+
+  ┌─ Step 4 ─ Install Django ──────────────────────────────────
+  │
+  │   pip install Django==6.0.6
+  │
+  └────────────────────────────────────────────────────────────
+
+
+  ┌─ Step 5 ─ Set up the database ─────────────────────────────
+  │
+  │   python manage.py migrate
+  │
+  └────────────────────────────────────────────────────────────
+
+
+  ┌─ Step 6 ─ Start the server ────────────────────────────────
+  │
+  │   python manage.py runserver
+  │
+  └────────────────────────────────────────────────────────────
+
+
+  Then open →  http://127.0.0.1:8000/
